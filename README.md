@@ -15,8 +15,8 @@ GPU: A100 High Ram (80GB)
 
 | Metric | Original paper | Reproduction | Deep Learning |
 |---|---:|---:|---:|
-| Task accuracy change | [-0.7%] | [value] | [3.29%] |
-| Tool-call reduction | [38%] | [35%] | [18%] |
+| Task accuracy change (percentage points)| -0.7% | 0.2% | 3.29% |
+| Tool-call reduction | 38% | 35% | 18% |
 ## Differences from the original
 
 - Reproduction uses the original logistic regression classifier
