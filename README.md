@@ -1,23 +1,34 @@
 # When2Tool Reproduction
 
-An reproduction of [When2Tool](https://arxiv.org/abs/2605.09252), which studies
-when language models should use external tools.
+An independent reproduction of [When2Tool](https://arxiv.org/abs/2605.09252),
+a benchmark for studying when language models should use external tools.
 
 ## Overview
 
-I recreated the logistic regression classifier that the original paper used, along with a deep learning extension to solve an idea. The code can be found in this repository.
+This project reproduces the paper's logistic regression probe for predicting
+whether a tool is needed. It also explores an extension that replaces the
+logistic regression classifier with a multilayer perceptron (MLP).
 
-## Setup
-Due to GPU limitations, I evaluated a single model, Qwen3-4B, while the original paper aggregated data from 6 different models.### Requirements
-GPU: A100 High Ram (80GB)
+Both experiments use Qwen3-4B-Instruct. The original paper evaluated six
+models; the original-paper results below are specifically for Qwen3-4B.
 
 ## Results
 
-| Metric | Original paper | Reproduction | Deep Learning |
+| Metric | Original paper | Logistic regression reproduction | MLP extension |
 |---|---:|---:|---:|
-| Task accuracy change (percentage points)| -0.7% | 0.2% | 3.29% |
-| Tool-call reduction | 38% | 35% | 18% |
-## Differences from the original
+| Task accuracy change | −0.7 pp | +0.2 pp | +3.29 pp |
+| Tool-call reduction | 38.2% | 35% | 18% |
 
-- Reproduction uses the original logistic regression classifier
-- Deep Learning uses a MLP model
+Accuracy changes are in percentage points. Tool-call reduction is calculated
+relative to the amount of tool calls without the probe.
+
+The original paper's Qwen3-4B result compares its default baseline with
+Probe&Prefill at a threshold of 0.5. The baseline made 2,118 tool calls,
+while Probe&Prefill made 1,309.
+GPU: NVIDIA A100 80 GB
+
+## Differences
+
+- The original paper evaluated six models; this project evaluates Qwen3-4B.
+- The MLP is an extension of the paper's logistic regression approach.
+- [Add any differences in dataset, test size, runs, or evaluation settings.]
