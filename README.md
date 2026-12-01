@@ -21,10 +21,6 @@ models; the original-paper results below are specifically for Qwen3-4B.
 
 Accuracy changes are in percentage points. Tool-call reduction is calculated
 relative to the amount of tool calls without the probe.
-
-The original paper's Qwen3-4B result compares its default baseline with
-Probe&Prefill at a threshold of 0.5. The baseline made 2,118 tool calls,
-while Probe&Prefill made 1,309.
 GPU: NVIDIA A100 80 GB
 
 ## Differences
