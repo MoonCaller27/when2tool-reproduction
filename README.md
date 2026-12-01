@@ -20,7 +20,7 @@ models; the original-paper results below are specifically for Qwen3-4B.
 | Tool-call reduction | 38.2% | 35% | 18% |
 
 Accuracy changes are in percentage points. Tool-call reduction is calculated
-relative to the amount of tool calls without the probe.
+relative to the amount of tool calls under the default (without the probe).
 
 
 GPU: NVIDIA A100 80 GB
