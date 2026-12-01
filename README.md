@@ -30,3 +30,4 @@ GPU: NVIDIA A100 80 GB
 - The original paper evaluated six models; this project evaluates Qwen3-4B.
 - The MLP is an extension of the paper's logistic regression approach.
 - The original paper does three runs; this project does one due to limited GPU resources.
+- The logistic regression reproduction uses the final hidden layer; the MLP model uses all hidden layers.
